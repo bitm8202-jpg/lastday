@@ -35,6 +35,7 @@ git clone respository_address(link)
 git push origin main
 git pull origin main
 
+git checkout commit/branch_name
 
 
 
